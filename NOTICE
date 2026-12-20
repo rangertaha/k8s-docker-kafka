@@ -1,0 +1,10 @@
+k8s-docker-kafka
+Copyright 2017 Rangertaha
+
+This is based on kubernetes-kafka by CloudTrack
+(https://github.com/cloudtrackinc/kubernetes-kafka), licensed under the
+Apache License, Version 2.0.
+
+Parts of src/main/scala/kafka/admin/AutoExpand.scala come from Apache Kafka's
+ReassignPartitionsCommand (https://github.com/apache/kafka), licensed under
+the Apache License, Version 2.0.

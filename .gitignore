@@ -11,3 +11,9 @@ gradle-app.setting
 # Created by .ignore support plugin (hsz.mobi)
 
 .idea/
+# plans and local notes
+plans/
+.claude/plans/
+PLAN.md
+*.plan.md
+docs/superpowers/
